@@ -1,0 +1,1 @@
+<link rel='stylesheet' href='../public/style.css'><div class='container'><h2>Classement</h2><table><tr><th>Équipe</th><th>Points</th></tr><?php foreach($classement as $row): ?><tr><td><?= htmlspecialchars($row['nom']) ?></td><td><?= $row['points'] ?></td></tr><?php endforeach; ?></table></div>

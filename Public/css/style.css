@@ -1,0 +1,194 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #222;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== HEADER ===== */
+header.site-header {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .brand {
+  font-size: 1.4em;
+  font-weight: bold;
+  color: #333;
+}
+
+header nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+header nav a:hover {
+  color: #0077cc;
+}
+
+/* ===== MAIN ===== */
+main.container {
+  flex: 1;
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* ===== FOOTER ===== */
+footer.site-footer {
+  background: #fff;
+  border-top: 1px solid #ddd;
+  color: #666;
+  text-align: left;
+  padding: 10px 20px;
+  font-size: 0.85em;
+}
+
+/* ===== BOUTONS ===== */
+button,
+.btn,
+.file-upload.btn {
+  display: inline-block;
+  padding: 8px 14px;
+  border: 1px solid #ccc;
+  background: #fff;
+  color: #222;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s ease, transform 0.1s ease, border-color 0.2s ease;
+}
+
+button:hover,
+.btn:hover,
+.file-upload.btn:hover {
+  background: #f0f0f0;
+  border-color: #bbb;
+}
+
+button:active,
+.btn:active,
+.file-upload.btn:active {
+  transform: translateY(1px);
+}
+
+button.danger,
+.btn.danger {
+  border: 1px solid #d9534f;
+  background: #f8d7da;
+  color: #a94442;
+}
+
+button.danger:hover,
+.btn.danger:hover {
+  background: #f5c6cb;
+}
+
+/* ===== FORMULAIRES ===== */
+form fieldset {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 20px;
+  background: #fff;
+  border-radius: 6px;
+}
+
+form legend {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+form input[type="text"] {
+  padding: 6px 10px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: auto;      /* ← laisse la largeur naturelle */
+  min-width: 200px; /* ← optionnel : largeur mini */
+  max-width: 300px; /* ← optionnel : largeur maxi */
+}
+
+form input[type="file"],
+form select {
+  padding: 6px 10px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+
+/* ===== TABLEAUX ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+table th,
+table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+table th {
+  background: #f1f1f1;
+  font-weight: bold;
+}
+
+table tr:nth-child(even) {
+  background: #fafafa;
+}
+
+/* ===== IMAGES ===== */
+img.thumb {
+  max-width: 60px;
+  height: auto;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* ===== ALERTES ===== */
+.alert {
+  background: #fff8d8;
+  border: 1px solid #f0d98e;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  color: #6b5b13;
+}
+
+/* ===== INPUT FILE CUSTOM ===== */
+.file-upload input[type="file"] {
+  display: none;
+}
+
+.file-upload.btn {
+  margin-top: 6px;
+  text-align: center;
+}

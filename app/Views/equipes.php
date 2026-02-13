@@ -1,0 +1,1 @@
+<link rel='stylesheet' href='../public/style.css'><div class='container'><h2>Équipes</h2><ul><?php foreach($equipes as $e): ?><li><?= htmlspecialchars($e['nom']) ?></li><?php endforeach; ?></ul></div>
